@@ -1,0 +1,15 @@
+# Install this as your GitHub profile README
+
+1. Open GitHub and create a **new public repository**.
+2. Name the repository exactly `aman-165` (the same as your GitHub username).
+3. Initialize it with a README, or create it empty.
+4. Extract this ZIP.
+5. Upload `README.md` and the complete `assets` folder to the root of the `aman-165` repository.
+6. Commit the changes to the `main` branch.
+7. Open https://github.com/aman-165 to see your profile README.
+
+Important:
+- The profile repository name must exactly match your username: `aman-165`.
+- Keep the `assets` folder and `README.md` together; the banner uses a relative path.
+- The Studora source repository is currently private, so the profile links only to its public live website.
+- You can change the displayed name, text, featured projects, and social links in README.md at any time.
