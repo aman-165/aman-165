@@ -49,7 +49,6 @@ I’m continuously expanding this toolkit as I work on new projects.
       <p>A student productivity platform for organizing subjects, tracking syllabus progress, planning study sessions, managing exams, and reviewing learning progress.</p>
       <p><strong>Built with:</strong> React, Vite, Tailwind CSS, Supabase</p>
       <a href="https://studora-one.vercel.app/"><strong>↗ Live Website</strong></a>
-      <br/><sub>Source repository is currently private.</sub>
     </td>
     <td width="50%">
       <h3>🎯 Guess The Number</h3>
